@@ -1,0 +1,9 @@
+StudentID,Branch,Skill,Internship,Company,Package
+1,Computer,Python,Yes,TCS,4.5
+2,Computer,Java,Yes,Infosys,5.0
+3,IT,SQL,No,Wipro,3.8
+4,Mechanical,AutoCAD,No,None,0
+5,Computer,Data Analytics,Yes,Accenture,6.5
+6,IT,Python,Yes,Capgemini,4.2
+7,ENTC,Embedded,No,None,0
+8,Computer,AI,Yes,Cognizant,7.2
